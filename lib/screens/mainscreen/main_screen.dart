@@ -15,7 +15,7 @@ class BtmNavScreenIndex {
 }
 
 class MainScreen extends StatefulWidget {
-  MainScreen({super.key});
+  const MainScreen({super.key});
 
   @override
   State<MainScreen> createState() => _MainScreenState();
@@ -45,25 +45,23 @@ class _MainScreenState extends State<MainScreen> {
   // map[1] => _basketKey
   // map[2] => _profileKey
 
-  Future<bool> _onWillPop() async {
-    if (map[selectedIndex]!.currentState!.canPop()) {
-      map[selectedIndex]!.currentState!.pop();
-    } else if (_routeHistory.length > 1) {
-      setState(() {
-        _routeHistory.removeLast();
-        selectedIndex = _routeHistory.last;
-      });
-    }
-
-    return false;
-  }
-
   @override
   Widget build(BuildContext context) {
     var size = MediaQuery.of(context).size;
     double btmNavHeight = size.height * .1;
-    return WillPopScope(
-      onWillPop: _onWillPop,
+    return PopScope(
+      canPop: false,
+      onPopInvoked: (didPop) {
+        if (didPop) return;
+        if (map[selectedIndex]!.currentState!.canPop()) {
+          map[selectedIndex]!.currentState!.pop();
+        } else if (_routeHistory.length > 1) {
+          setState(() {
+            _routeHistory.removeLast();
+            selectedIndex = _routeHistory.last;
+          });
+        }
+      },
       child: Scaffold(
         body: Stack(
           children: [

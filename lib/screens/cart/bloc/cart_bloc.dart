@@ -1,6 +1,5 @@
 import 'package:bloc/bloc.dart';
 import 'package:equatable/equatable.dart';
-import 'package:flutter/physics.dart';
 import 'package:watch_store/data/model/cart.dart';
 import 'package:watch_store/data/repo/cart_repo.dart';
 

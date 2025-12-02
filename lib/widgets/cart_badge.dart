@@ -4,7 +4,7 @@ import 'package:watch_store/gen/assets.gen.dart';
 
 class CartBadge extends StatelessWidget {
   const CartBadge({super.key, this.count = 0});
-  final count;
+  final int count;
   @override
   Widget build(BuildContext context) {
     return Stack(

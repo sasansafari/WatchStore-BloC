@@ -6,7 +6,6 @@ import 'package:watch_store/component/text_style.dart';
 import 'package:watch_store/data/repo/cart_repo.dart';
 import 'package:watch_store/data/repo/product_repo.dart';
 import 'package:watch_store/gen/assets.gen.dart';
-import 'package:watch_store/res/colors.dart';
 import 'package:watch_store/res/dimens.dart';
 import 'package:watch_store/screens/product_list/bloc/product_list_bloc.dart';
 import 'package:watch_store/widgets/app_bar.dart';
@@ -14,8 +13,8 @@ import 'package:watch_store/widgets/cart_badge.dart';
 import 'package:watch_store/widgets/product_item.dart';
 
 class ProductListScreen extends StatelessWidget {
-  final param;
-  ProductListScreen({super.key, this.param});
+  final dynamic param;
+  const ProductListScreen({super.key, this.param});
 
   @override
   Widget build(BuildContext context) {
@@ -54,7 +53,7 @@ class ProductListScreen extends StatelessWidget {
             )),
             body: Column(
               children: [
-                TagList(),
+                const TagList(),
                 BlocBuilder<ProductListBloc, ProductListState>(
                   builder: (context, state) {
                     if (state is ProductListLoading) {

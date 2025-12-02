@@ -14,11 +14,11 @@ class HomeRemoteDataSrc implements IHomeDataSrc {
 
   @override
   Future<Home> getHome() async {
-    final Home _home;
+    final Home home;
 
     final response = await httpClient.get(Endpoints.home);
     HTTPResponseValidator.isValidStatusCode(response.statusCode ?? 0);
-    _home = Home.fromJson(response.data['data']);
-    return _home;
+    home = Home.fromJson(response.data['data']);
+    return home;
   }
 }

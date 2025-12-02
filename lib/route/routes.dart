@@ -9,9 +9,9 @@ import 'package:watch_store/screens/register/register_screen.dart';
 
 Map<String, Widget Function(BuildContext)> routes = {
   ScreenNames.sendSmsScreen: (context) => SendSmsScreen(),
-  ScreenNames.verifyCodeScreen: (context) => VerifyCodeScreen(),
-  ScreenNames.registerScreen: (context) => RegisterScreen(),
-  ScreenNames.mainScreen: (context) => MainScreen(),
-  ScreenNames.productListScreen: (context) => ProductListScreen(),
+  ScreenNames.verifyCodeScreen: (context) => const VerifyCodeScreen(),
+  ScreenNames.registerScreen: (context) => const RegisterScreen(),
+  ScreenNames.mainScreen: (context) => const MainScreen(),
+  ScreenNames.productListScreen: (context) => const ProductListScreen(),
   ScreenNames.productSingleScreen: (context) => const ProductSingleScreen(),
 };

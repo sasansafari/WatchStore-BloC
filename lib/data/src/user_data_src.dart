@@ -1,6 +1,6 @@
 import 'package:flutter_osm_plugin/flutter_osm_plugin.dart';
 import 'package:watch_store/data/model/order.dart';
-import 'package:watch_store/data/model/userInfo.dart';
+import 'package:watch_store/data/model/userinfo.dart';
 
 abstract class IUserDataSrc {
   Future<UserInfo> getUserInfo();

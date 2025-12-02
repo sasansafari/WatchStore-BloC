@@ -1,9 +1,7 @@
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/src/widgets/container.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:watch_store/component/text_style.dart';
 import 'package:watch_store/data/model/user.dart';
 import 'package:watch_store/res/dimens.dart';
 import 'package:watch_store/res/strings.dart';
@@ -20,18 +18,18 @@ import '../../route/names.dart';
 //sasansafari_dev
 
 class RegisterScreen extends StatefulWidget {
-  RegisterScreen({super.key});
+  const RegisterScreen({super.key});
 
   @override
   State<RegisterScreen> createState() => _RegisterScreenState();
 }
 
 class _RegisterScreenState extends State<RegisterScreen> {
-  TextEditingController _controllerNameLastName = TextEditingController();
-  TextEditingController _controllerPhone = TextEditingController();
-  TextEditingController _controllerAddress = TextEditingController();
-  TextEditingController _controllerPostalCode = TextEditingController();
-  TextEditingController _controllerLocation = TextEditingController();
+  final TextEditingController _controllerNameLastName = TextEditingController();
+  final TextEditingController _controllerPhone = TextEditingController();
+  final TextEditingController _controllerAddress = TextEditingController();
+  final TextEditingController _controllerPostalCode = TextEditingController();
+  final TextEditingController _controllerLocation = TextEditingController();
   double lat = 0.0;
   double lng = 0.0;
 
@@ -130,8 +128,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
                                     lat: lat,
                                     lng: lng);
 
-                                BlocProvider.of<RegisterCubit>(context)
-                                    .register(user: user);
+                                if (context.mounted) {
+                                  BlocProvider.of<RegisterCubit>(context)
+                                      .register(user: user);
+                                }
                               });
                         }
                       },

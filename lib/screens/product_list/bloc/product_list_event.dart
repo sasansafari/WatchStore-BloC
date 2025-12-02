@@ -8,7 +8,7 @@ sealed class ProductListEvent extends Equatable {
 }
 
 class ProductListInit extends ProductListEvent {
-  final param;
+  final dynamic param;
   const ProductListInit({required this.param});
   @override
   List<Object> get props => [param];

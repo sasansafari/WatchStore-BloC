@@ -7,15 +7,14 @@ ThemeData lightTheme() {
     brightness: Brightness.light,
     iconTheme: const IconThemeData(color: Colors.black),
     primaryColor: AppColors.primaryColor,
-    elevatedButtonTheme: ElevatedButtonThemeData(
+    elevatedButtonTheme: const ElevatedButtonThemeData(
         style: ButtonStyle(
-            backgroundColor:
-                const MaterialStatePropertyAll(AppColors.primaryColor))),
+            backgroundColor: WidgetStatePropertyAll(AppColors.primaryColor))),
     scaffoldBackgroundColor: AppColors.scaffoldBackgroundColor,
     inputDecorationTheme: InputDecorationTheme(
       filled: true,
-      fillColor: MaterialStateColor.resolveWith((states) {
-        if (states.contains(MaterialState.focused)) {
+      fillColor: WidgetStateColor.resolveWith((states) {
+        if (states.contains(WidgetState.focused)) {
           return AppColors.focusedTextField;
         } else {
           return AppColors.unFocusedTextField;

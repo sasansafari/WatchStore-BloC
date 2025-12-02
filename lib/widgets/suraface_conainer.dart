@@ -8,7 +8,7 @@ class SurfaceContainer extends StatelessWidget {
     required this.child,
   });
 
-  final child;
+  final Widget child;
 
   @override
   Widget build(BuildContext context) {

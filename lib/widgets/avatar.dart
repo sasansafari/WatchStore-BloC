@@ -1,5 +1,4 @@
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/src/widgets/container.dart';
 import 'package:watch_store/component/text_style.dart';
 import 'package:watch_store/gen/assets.gen.dart';
 import 'package:watch_store/res/dimens.dart';
@@ -8,8 +7,8 @@ import 'package:watch_store/res/strings.dart';
 
 class Avatar extends StatelessWidget {
   const Avatar({super.key, required this.onTap, required this.file});
-  final onTap;
-  final file;
+  final VoidCallback onTap;
+  final dynamic file;
   @override
   Widget build(BuildContext context) {
     final size = MediaQuery.sizeOf(context);

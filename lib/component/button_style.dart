@@ -5,6 +5,6 @@ class AppButtonStyles {
   AppButtonStyles._();
 
   static ButtonStyle mainButtonStyle = ButtonStyle(
-      shape: MaterialStatePropertyAll(RoundedRectangleBorder(
+      shape: WidgetStatePropertyAll(RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(AppDimens.medium))));
 }

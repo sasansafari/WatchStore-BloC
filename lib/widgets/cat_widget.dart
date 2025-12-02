@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/svg.dart';
 import 'package:watch_store/component/text_style.dart';
 
 import '../res/dimens.dart';
@@ -13,10 +12,10 @@ class CatWidget extends StatelessWidget {
     required this.iconPath,
   });
 
-  final title;
-  final ontap;
-  final colors;
-  final iconPath;
+  final String title;
+  final VoidCallback ontap;
+  final List<Color> colors;
+  final String iconPath;
 
   @override
   Widget build(BuildContext context) {

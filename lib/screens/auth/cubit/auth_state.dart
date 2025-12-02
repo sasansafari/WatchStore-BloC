@@ -10,7 +10,7 @@ final class LoadingState extends AuthState {}
 final class ErrorState extends AuthState {}
 
 final class SentState extends AuthState {
-  final mobile;
+  final String mobile;
   SentState({required this.mobile});
 }
 
