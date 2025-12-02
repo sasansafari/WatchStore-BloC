@@ -10,8 +10,8 @@ import 'package:watch_store/screens/cart/bloc/cart_bloc.dart';
 import 'package:watch_store/widgets/suraface_conainer.dart';
 
 class ShoppingCartItem extends StatefulWidget {
-  ShoppingCartItem({super.key, required this.cartModel});
-  CartModel cartModel;
+  const ShoppingCartItem({super.key, required this.cartModel});
+  final CartModel cartModel;
 
   @override
   State<ShoppingCartItem> createState() => _ShoppingCartItemState();

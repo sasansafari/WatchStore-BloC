@@ -1,4 +1,4 @@
-import 'package:carousel_slider/carousel_controller.dart';
+import 'package:carousel_slider/carousel_controller.dart' as carousel;
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:watch_store/data/model/slide.dart';
@@ -14,7 +14,7 @@ class AppSlider extends StatefulWidget {
 }
 
 class _AppSliderState extends State<AppSlider> {
-  final CarouselController _controller = CarouselController();
+  final carousel.CarouselController _controller = carousel.CarouselController();
 
   int _current = 0;
 
@@ -29,7 +29,7 @@ class _AppSliderState extends State<AppSlider> {
               carouselController: _controller,
               items: widget.imgList
                   .map((e) => Padding(
-                        padding: EdgeInsets.all(AppDimens.medium),
+                        padding: const EdgeInsets.all(AppDimens.medium),
                         child: ClipRRect(
                             borderRadius:
                                 BorderRadius.circular(AppDimens.medium),

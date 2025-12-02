@@ -7,7 +7,6 @@ import 'package:watch_store/data/repo/home_rep.dart';
 import 'package:watch_store/gen/assets.gen.dart';
 import 'package:watch_store/res/colors.dart';
 import 'package:watch_store/res/dimens.dart';
-import 'package:watch_store/res/strings.dart';
 import 'package:watch_store/screens/home/bloc/home_bloc.dart';
 import 'package:watch_store/screens/product_list/product_list_screen.dart';
 import 'package:watch_store/widgets/app_slider.dart';
@@ -20,7 +19,6 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Size size = MediaQuery.sizeOf(context);
     return BlocProvider(
       create: (context) {
         final homeBloc = HomeBloc(homeRepository);

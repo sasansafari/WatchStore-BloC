@@ -1,4 +1,3 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:watch_store/gen/fonts.gen.dart';
 import 'package:watch_store/res/colors.dart';

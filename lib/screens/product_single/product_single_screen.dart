@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:watch_store/component/extention.dart';
@@ -16,7 +15,7 @@ import 'package:watch_store/widgets/app_bar.dart';
 import 'package:watch_store/widgets/cart_badge.dart';
 
 class ProductSingleScreen extends StatelessWidget {
-  final id;
+  final dynamic id;
   const ProductSingleScreen({super.key, this.id});
 
   @override
@@ -105,7 +104,7 @@ class ProductSingleScreen extends StatelessWidget {
                     listener: (cartContext, cartState) {
                       if (cartState is CartItemAddedState) {
                         ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-                            duration: Duration(seconds: 1),
+                            duration: const Duration(seconds: 1),
                             backgroundColor: AppColors.success,
                             content: Text(
                               "با موفقیت به سبد خرید افزوده شد",
@@ -143,7 +142,7 @@ class ProductSingleScreen extends StatelessWidget {
               ),
             ));
           } else if (state is ProductSingleError) {
-            return Text("error");
+            return const Text("error");
           } else {
             throw Exception("invalid");
           }
@@ -265,7 +264,7 @@ class CommentsList extends StatelessWidget {
 }
 
 class Review extends StatelessWidget {
-  final text;
+  final dynamic text;
   const Review({super.key, this.text});
 
   @override

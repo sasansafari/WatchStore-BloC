@@ -42,7 +42,7 @@ class MyApp extends StatelessWidget {
                     },
                   ),
                 ],
-                child: MainScreen(),
+                child: const MainScreen(),
               );
             } else if (state is LoggedOutState) {
               return SendSmsScreen();

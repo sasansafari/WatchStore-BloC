@@ -4,25 +4,24 @@ import 'package:flutter/material.dart';
 import 'package:watch_store/component/extention.dart';
 import 'package:watch_store/component/text_style.dart';
 import 'package:watch_store/data/model/product.dart';
-import 'package:watch_store/gen/assets.gen.dart';
 import 'package:watch_store/res/colors.dart';
 import 'package:watch_store/res/dimens.dart';
 import 'package:watch_store/screens/product_single/product_single_screen.dart';
 import 'package:watch_store/utils/format_time.dart';
 
 class ProductItem extends StatefulWidget {
-  ProductItem({
+  const ProductItem({
     super.key,
     required this.product,
   });
-  Product product;
+  final Product product;
 
   @override
   State<ProductItem> createState() => _ProductItemState();
 }
 
 class _ProductItemState extends State<ProductItem> {
-  Duration _duration = Duration(seconds: 0);
+  Duration _duration = const Duration(seconds: 0);
   late Timer _timer;
   int insecond = 0;
   @override
@@ -37,6 +36,12 @@ class _ProductItemState extends State<ProductItem> {
       insecond = _duration.inSeconds;
       startTimer();
     }
+  }
+
+  @override
+  void dispose() {
+    _timer.cancel();
+    super.dispose();
   }
 
   @override

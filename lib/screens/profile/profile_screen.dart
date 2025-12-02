@@ -85,7 +85,7 @@ class ProfileScreen extends StatelessWidget {
                   svgIcon: Assets.svg.phone,
                   content: "136554",
                 ),
-                SurfaceContainer(child: Text("قوانین"))
+                const SurfaceContainer(child: Text("قوانین"))
               ],
             ),
           ),
@@ -96,14 +96,14 @@ class ProfileScreen extends StatelessWidget {
 }
 
 class ProfileItem extends StatelessWidget {
-  ProfileItem({
+  const ProfileItem({
     super.key,
     required this.svgIcon,
     required this.content,
   });
 
-  final svgIcon;
-  final content;
+  final String svgIcon;
+  final String content;
 
   @override
   Widget build(BuildContext context) {

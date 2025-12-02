@@ -1,16 +1,4 @@
-buildscript {
-    ext.kotlin_version = '1.8.0'
-    repositories {
-        mavenCentral()
-        google()
 
-    }
-
-    dependencies {
-        classpath 'com.android.tools.build:gradle:7.1.2'
-        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:' + String.valueOf(kotlin_version)
-    }
-}
 
 allprojects {
     repositories {

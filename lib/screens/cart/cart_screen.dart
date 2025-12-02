@@ -112,8 +112,8 @@ class CartScreen extends StatelessWidget {
                   onTap: () =>
                       BlocProvider.of<CartBloc>(context).add(PayEvent()),
                   child: Container(
-                    padding: EdgeInsets.all(AppDimens.medium),
-                    margin: EdgeInsets.all(AppDimens.medium),
+                    padding: const EdgeInsets.all(AppDimens.medium),
+                    margin: const EdgeInsets.all(AppDimens.medium),
                     decoration: const BoxDecoration(
                         color: AppColors.surfaceColor,
                         borderRadius: BorderRadius.all(
@@ -159,8 +159,8 @@ class CartScreen extends StatelessWidget {
 }
 
 class CartList extends StatelessWidget {
-  List<CartModel> list;
-  CartList({super.key, required this.list});
+  final List<CartModel> list;
+  const CartList({super.key, required this.list});
 
   @override
   Widget build(BuildContext context) {

@@ -8,6 +8,6 @@ sealed class ProductSingleEvent extends Equatable {
 }
 
 class ProductSingleInit extends ProductSingleEvent {
-  final id;
+  final dynamic id;
   const ProductSingleInit({required this.id});
 }
